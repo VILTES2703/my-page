@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title">Tu Nombre Apellido — Página personal</title>
+<meta name="description" data-i18n-content="meta.description" content="Página personal de Tu Nombre — sobre mí, CV, blog y contacto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- KaTeX: permite escribir fórmulas en TeX dentro del HTML -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <span class="nav__brand">Tu Nombre</span>
+    <div class="nav__right">
+      <nav>
+        <ul class="nav__links">
+          <li><a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+          <li><a href="#cv" data-i18n="nav.cv">CV</a></li>
+          <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="nav__lang" role="group" aria-label="Idioma / Language">
+        <button class="lang-btn lang-btn--active" data-lang="es">ES</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <p class="hero__eyebrow" data-i18n="hero.eyebrow">Tu carrera · Tu universidad · Tu ciudad, país</p>
+  <h1 class="hero__title">Tu Nombre <span class="hero__title-accent">Apellido</span></h1>
+  <p class="hero__tagline" data-i18n="hero.tagline">una frase corta que te describa — tu lema o forma de ver tu disciplina</p>
+  <div class="hero__actions">
+    <a href="#blog" class="btn btn--primary" data-i18n="hero.btnWork">Ver mi trabajo</a>
+    <a href="#contacto" class="btn btn--ghost" data-i18n="hero.btnContact">Contacto</a>
+  </div>
+  <div class="hero__portrait">
+    <img src="images/profile.jpg" alt="Foto de Tu Nombre" data-i18n-alt="hero.portraitAlt" onerror="this.src='https://placehold.co/480x480/E7E9EC/2B2E33?text=Tu+foto+aqu%C3%AD'">
+  </div>
+</section>
+
+<!-- ===== QUOTE ===== -->
+<section class="quote">
+  <blockquote>
+    <span data-i18n="quote.text">“Escribí acá una frase, cita o principio que te represente.”</span>
+    <cite data-i18n="quote.cite">— Autor de la cita</cite>
+  </blockquote>
+</section>
+
+<!-- ===== SOBRE MI ===== -->
+<section id="sobre-mi" class="section about">
+  <h2 class="section__title" data-i18n="about.title">Sobre <em>mí</em></h2>
+  <div class="about__grid">
+    <div class="about__text">
+      <p data-i18n="about.p1">Soy Tu Nombre, [tu profesión/disciplina] en formación, viviendo en [tu ciudad, país]. Contá en 2 o 3 líneas qué estudiás o a qué te dedicás, y en qué proyecto o tema estás enfocado ahora mismo.</p>
+      <p data-i18n="about.p2">Contá tu recorrido: de dónde venís, qué te formó, y qué convicción o motor te acompaña hoy.</p>
+
+      <h3 data-i18n="about.h1">Lo que me mueve</h3>
+      <p data-i18n="about.p3">Explicá qué te apasiona dentro de tu campo, qué intersecciones te interesan y qué proyectos o experiencias marcaron tu camino hasta ahora.</p>
+
+      <h3 data-i18n="about.h2">Docencia / trabajo</h3>
+      <p data-i18n="about.p4">Si enseñás, trabajás o hacés consultoría, contalo acá: hace cuánto, en qué temas, y qué disfrutás de esa tarea.</p>
+
+      <h3 data-i18n="about.h3">Intereses &amp; hobbies</h3>
+      <p class="chips" data-i18n="about.chips">🏔 Hobby uno · 📖 Hobby dos · 🎵 Hobby tres · 🎮 Hobby cuatro · ✍️ Hobby cinco</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CV ===== -->
+<section id="cv" class="section cv">
+  <h2 class="section__title" data-i18n="cv.title">Currículum Vitae</h2>
+  <p class="section__hint" data-i18n="cv.hint">Los ítems marcados con <span class="xref-icon" aria-hidden="true">⤢</span> se amplían — con fotos, notas de prensa o el reconocimiento en sí — en <a href="#blog">Blog</a>.</p>
+  <a href="#" class="btn btn--ghost btn--small" data-i18n="cv.btnPdf">↓ Descargar PDF</a>
+
+  <h3 class="cv__group-title" data-i18n="cv.groupExperience">Experiencia</h3>
+  <ol class="timeline">
+    <li class="timeline__item" id="cv-experiencia-1">
+      <div class="timeline__meta">2024 — presente</div>
+      <div class="timeline__content">
+        <h4 data-i18n="cv.exp1.title">Puesto o rol</h4>
+        <p class="timeline__org" data-i18n="cv.exp1.org">Institución · Ciudad, país</p>
+        <p data-i18n="cv.exp1.desc">Descripción breve de la tarea, tesis o proyecto que estás realizando.</p>
+      </div>
+    </li>
+    <li class="timeline__item" id="cv-experiencia-2">
+      <div class="timeline__meta">2023</div>
+      <div class="timeline__content">
+        <h4 data-i18n="cv.exp2.title">Participación en congreso
+          <a href="#blog-congreso-1" class="xref" data-xref-target="blog-congreso-1" title="Ver en Blog">⤢</a>
+        </h4>
+        <p class="timeline__org" data-i18n="cv.exp2.org">Nombre del congreso · Ciudad</p>
+        <p data-i18n="cv.exp2.desc">Exposición de resultados preliminares — ver la crónica completa, con fotos, en el Blog.</p>
+      </div>
+    </li>
+  </ol>
+
+  <h3 class="cv__group-title" data-i18n="cv.groupEducation">Formación</h3>
+  <ol class="timeline">
+    <li class="timeline__item" id="cv-beca">
+      <div class="timeline__meta">2023</div>
+      <div class="timeline__content">
+        <h4 data-i18n="cv.beca.title">Nombre de la beca o programa
+          <a href="#blog-reconocimiento-1" class="xref" data-xref-target="blog-reconocimiento-1" title="Ver en Blog">⤢</a>
+        </h4>
+        <p class="timeline__org" data-i18n="cv.beca.org">Institución otorgante · Ciudad</p>
+        <p data-i18n="cv.beca.desc">Breve descripción del programa o beca.</p>
+      </div>
+    </li>
+    <li class="timeline__item" id="cv-formacion-1">
+      <div class="timeline__meta" data-i18n="cv.form1.date">Esperada 2026</div>
+      <div class="timeline__content">
+        <h4 data-i18n="cv.form1.title">Nombre de la carrera</h4>
+        <p class="timeline__org" data-i18n="cv.form1.org">Universidad · Ciudad</p>
+      </div>
+    </li>
+  </ol>
+
+  <h3 class="cv__group-title" data-i18n="cv.groupLangs">Idiomas &amp; herramientas</h3>
+  <div class="tags">
+    <span class="tag" data-i18n="cv.tag.es">Español</span><span class="tag" data-i18n="cv.tag.en">Inglés</span><span class="tag">Python</span>
+    <span class="tag">Git</span><span class="tag">LaTeX</span><span class="tag" data-i18n="common.tag">Herramienta X</span>
+  </div>
+
+  <h3 class="cv__group-title" data-i18n="cv.groupProfiles">Perfiles</h3>
+  <div class="profile-links">
+    <a href="https://github.com/tu-usuario" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://instagram.com/tu-usuario" target="_blank" rel="noopener">Instagram ↗</a>
+  </div>
+</section>
+
+<!-- ===== BLOG (incluye proyectos + trayectoria) ===== -->
+<section id="blog" class="section blog">
+  <h2 class="section__title" data-i18n="blog.title">Blog &amp; trayectoria</h2>
+  <p class="section__hint" data-i18n="blog.hint">Un solo lugar para todo: posteos, proyectos, congresos, prensa, publicaciones y reconocimientos. Los ítems marcados con <span class="xref-icon" aria-hidden="true">⤢</span> están conectados con un renglón puntual del <a href="#cv">CV</a>.</p>
+
+  <div class="entries__filters">
+    <button class="filter filter--active" data-filter="todos" data-i18n="filter.all">Todos</button>
+    <button class="filter" data-filter="blog" data-i18n="filter.blog">Blog</button>
+    <button class="filter" data-filter="proyecto" data-i18n="filter.projects">Proyectos</button>
+    <button class="filter" data-filter="congreso" data-i18n="filter.conferences">Congresos</button>
+    <button class="filter" data-filter="prensa" data-i18n="filter.press">Prensa</button>
+    <button class="filter" data-filter="publicacion" data-i18n="filter.publications">Publicaciones</button>
+    <button class="filter" data-filter="reconocimiento" data-i18n="filter.awards">Reconocimientos</button>
+  </div>
+
+  <div class="entries__list">
+
+    <!-- Congreso — se referencia desde CV -->
+    <article class="entry" data-type="congreso" id="blog-congreso-1">
+      <img class="entry__image" src="images/congreso-1.jpg" alt="Foto en el congreso" data-i18n-alt="entry.congreso1.alt" onerror="this.src='https://placehold.co/800x400/E7E9EC/6B7280?text=Foto+del+congreso'">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.conferences">Congresos</span>
+          <span class="entry__date">2023</span>
+          <a href="#cv-experiencia-2" class="xref" data-xref-target="cv-experiencia-2" title="Ver en CV">⤢</a>
+        </div>
+        <h3 class="entry__title" data-i18n="entry.congreso1.title">Nombre del congreso</h3>
+        <p data-i18n="entry.congreso1.body">Contá cómo fue la experiencia: qué presentaste, con quién, qué preguntas te hicieron, qué aprendiste. Es el lugar para expandir lo que en el CV es solo una línea.</p>
+      </div>
+    </article>
+
+    <!-- Reconocimiento — se referencia desde CV -->
+    <article class="entry" data-type="reconocimiento" id="blog-reconocimiento-1">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.awards">Reconocimientos</span>
+          <span class="entry__date">2023</span>
+          <a href="#cv-beca" class="xref" data-xref-target="cv-beca" title="Ver en CV">⤢</a>
+        </div>
+        <h3 class="entry__title" data-i18n="entry.reconocimiento1.title">Nombre de la beca o distinción</h3>
+        <p data-i18n="entry.reconocimiento1.body">Contá en qué consistió, quién la otorgó, cómo fue el proceso para conseguirla y qué significó para tu formación.</p>
+      </div>
+    </article>
+
+    <!-- Proyecto -->
+    <article class="entry" data-type="proyecto" id="blog-proyecto-1">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.projects">Proyectos</span>
+          <span class="entry__date">2024</span>
+        </div>
+        <h3 class="entry__title" data-i18n="entry.proyecto1.title">Nombre del proyecto uno</h3>
+        <p data-i18n="entry.proyecto1.body">Descripción: qué problema resuelve, con qué herramientas, y tu rol en él.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag" data-i18n="common.tag">Etiqueta</span></div>
+        <a href="#" class="card__link" data-i18n="projects.viewRepo">Ver repositorio ↗</a>
+      </div>
+    </article>
+
+    <!-- Proyecto -->
+    <article class="entry" data-type="proyecto" id="blog-proyecto-2">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.projects">Proyectos</span>
+          <span class="entry__date">2023</span>
+        </div>
+        <h3 class="entry__title" data-i18n="entry.proyecto2.title">Nombre del proyecto dos</h3>
+        <p data-i18n="entry.proyecto2.body">Descripción: qué problema resuelve, con qué herramientas, y tu rol en él.</p>
+        <div class="tags"><span class="tag" data-i18n="common.tag">Etiqueta</span><span class="tag" data-i18n="common.tag">Etiqueta</span></div>
+        <a href="#" class="card__link" data-i18n="projects.viewRepo">Ver repositorio ↗</a>
+      </div>
+    </article>
+
+    <!-- Prensa -->
+    <article class="entry" data-type="prensa" id="blog-prensa-1">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.press">Prensa</span>
+          <span class="entry__date" data-i18n="press.date1">Marzo 2026</span>
+        </div>
+        <h3 class="entry__title" data-i18n="press.outlet1">Nombre del diario local</h3>
+        <p data-i18n="press.desc1">Una línea sobre la nota: de qué trató o por qué te entrevistaron.</p>
+        <a href="#" target="_blank" rel="noopener" class="card__link" data-i18n="press.link1">Leer la nota ↗</a>
+      </div>
+    </article>
+
+    <!-- Publicación (con TeX) -->
+    <article class="entry" data-type="publicacion" id="blog-publicacion-1">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.publications">Publicaciones</span>
+          <span class="entry__date">2025</span>
+        </div>
+        <h3 class="entry__title" data-i18n="pub.title1">Título del trabajo: una cota para <span class="tex">\(\int_0^1 f(x)\,dx\)</span></h3>
+        <p data-i18n="pub.venue1">Revista o congreso · 2025</p>
+        <p data-i18n="pub.abstract1">
+          Resumen breve. Podés escribir fórmulas en línea como <span class="tex">\(\nabla \cdot \mathbf{E} = \rho/\varepsilon_0\)</span>,
+          o en bloque:
+        </p>
+        <p class="tex">\[ \hat{u}(\xi) = \int_{-\infty}^{\infty} u(x)\, e^{-2\pi i x \xi}\, dx \]</p>
+        <a href="#" target="_blank" rel="noopener" class="card__link" data-i18n="pub.link1">Ver publicación ↗</a>
+      </div>
+    </article>
+
+    <!-- Blog post -->
+    <article class="entry" data-type="blog" id="blog-post-1">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.blog">Blog</span>
+          <span class="entry__date" data-i18n="blog.post1.date">Marzo 2026</span>
+        </div>
+        <h3 class="entry__title" data-i18n="blog.post1.title">Título del primer posteo</h3>
+        <p data-i18n="blog.post1.desc">Un resumen breve sobre este posteo del blog.</p>
+        <a href="#" class="card__link" data-i18n="blog.readMore">Leer más →</a>
+      </div>
+    </article>
+
+    <!-- Blog post -->
+    <article class="entry" data-type="blog" id="blog-post-2">
+      <div class="entry__content">
+        <div class="entry__meta">
+          <span class="entry__badge" data-i18n="filter.blog">Blog</span>
+          <span class="entry__date" data-i18n="blog.post2.date">Febrero 2026</span>
+        </div>
+        <h3 class="entry__title" data-i18n="blog.post2.title">Título del segundo posteo</h3>
+        <p data-i18n="blog.post2.desc">Un resumen breve sobre este posteo del blog.</p>
+        <a href="#" class="card__link" data-i18n="blog.readMore">Leer más →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section id="contacto" class="section contact">
+  <h2 class="section__title" data-i18n="contact.title">Hablemos.</h2>
+  <p data-i18n="contact.p">¿Tenés una pregunta, una idea para colaborar, o simplemente querés charlar? Escribime.</p>
+  <div class="profile-links profile-links--large">
+    <a href="https://github.com/tu-usuario" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="mailto:tu-email@ejemplo.com">Email ↗</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <a href="#top">Tu Nombre</a>
+  <span data-i18n="footer.copyright">© 2026 · Tu ciudad, país</span>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
